@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2025-10-06T00:00:00.000Z" agent="ChatGPT EPC Generator" version="24.7.6" type="device">
+  <diagram id="epc_vert" name="EPC - Vyroba personalizovane bionicke koncetiny (vertical)">
+    <mxGraphModel dx="2400" dy="1800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3000" pageHeight="2200" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="hdr_0" value="Administrativa &amp; indikace" style="rounded=1;fillColor=#f5f5f5;strokeColor=#999999;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="80" width="360" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="hdr_1" value="R&amp;D (sken &amp; model)" style="rounded=1;fillColor=#f5f5f5;strokeColor=#999999;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="80" width="360" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="hdr_2" value="Výroba" style="rounded=1;fillColor=#f5f5f5;strokeColor=#999999;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="960" y="80" width="360" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="hdr_3" value="Testy" style="rounded=1;fillColor=#f5f5f5;strokeColor=#999999;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1380" y="80" width="360" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="hdr_4" value="Fitting &amp; akceptace" style="rounded=1;fillColor=#f5f5f5;strokeColor=#999999;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1800" y="80" width="360" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="hdr_5" value="Předání &amp; úhrada" style="rounded=1;fillColor=#f5f5f5;strokeColor=#999999;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="2220" y="80" width="360" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="hdr_6" value="Servis &amp; PMS" style="rounded=1;fillColor=#f5f5f5;strokeColor=#999999;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="2640" y="80" width="360" height="32" as="geometry"/>
+        </mxCell>
+
+        <!-- Administrativa & indikace -->
+        <mxCell id="E0_140" value="Pacient podal požadavek / doporučení lékaře" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="120" y="140" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="F0_250" value="Předběžná kvalifikace pacienta" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="120" y="250" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E0_360" value="Pacient kvalifikován" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="120" y="360" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="F0_470" value="Založení karty a právních dokumentů" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="120" y="470" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E0_580" value="Administrativa dokončena" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="120" y="580" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="F0_690" value="Lékařská indikace a předepsání pomůcky" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="120" y="690" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E0_800" value="Indikace potvrzena" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="120" y="800" width="360" height="60" as="geometry"/></mxCell>
+
+        <!-- R&D -->
+        <mxCell id="F1_140" value="3D sken zbytku končetiny" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="540" y="140" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E1_250" value="3D sken dokončen" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="540" y="250" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="F1_360" value="Modelování a úprava podle anatomie" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="540" y="360" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E1_470" value="Model vytvořen" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="540" y="470" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="F1_580" value="Klinicko-ergonomické posouzení modelu" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="540" y="580" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E1_690" value="Výsledek posouzení k dispozici" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="540" y="690" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="X12_800" value="X1" style="shape=rhombus;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="690" y="800" width="60" height="60" as="geometry"/></mxCell>
+        <mxCell id="F1_910" value="Příprava výrobní dokumentace" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="540" y="910" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E1_1020" value="Dokumentace připravena" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="540" y="1020" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="F1_1130" value="Úprava CAD modelu dle připomínek" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="540" y="1130" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E1_1240" value="Upravený model k re-posouzení" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="540" y="1240" width="360" height="60" as="geometry"/></mxCell>
+
+        <!-- Výroba -->
+        <mxCell id="F2_140" value="Plán výroby a objednání materiálu" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="960" y="140" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E2_250" value="Materiál a plán výroby dostupný" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="960" y="250" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="F2_360" value="3D tisk komponent" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="960" y="360" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E2_470" value="Komponenty vytištěny" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="960" y="470" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="F2_580" value="Postprocessing a povrchové úpravy" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="960" y="580" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E2_690" value="Komponenty připraveny k montáži" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="960" y="690" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="F2_800" value="Montáž a integrace senzorů a aktuátorů" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="960" y="800" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E2_910" value="Protéza sestavena" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="960" y="910" width="360" height="60" as="geometry"/></mxCell>
+
+        <!-- Testy -->
+        <mxCell id="F3_140" value="Kalibrace a základní funkční testy" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="1380" y="140" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E3_250" value="Výsledek základních testů k dispozici" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="1380" y="250" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="X23_360" value="X2" style="shape=rhombus;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="1510" y="360" width="60" height="60" as="geometry"/></mxCell>
+        <mxCell id="F3_470" value="Klinická validace a fitting u pacienta" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="1380" y="470" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E3_580" value="Fitting proveden" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="1380" y="580" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="F3_690" value="Oprava/rekalibrace, reprint dílu dle potřeby" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="1380" y="690" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E3_800" value="Nové výsledky základních testů k dispozici" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="1380" y="800" width="360" height="60" as="geometry"/></mxCell>
+
+        <!-- Fitting & akceptace -->
+        <mxCell id="F4_140" value="Akceptační test pacienta" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="1800" y="140" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E4_250" value="Výsledek akceptačního testu k dispozici" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="1800" y="250" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="X34_360" value="X3" style="shape=rhombus;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="1930" y="360" width="60" height="60" as="geometry"/></mxCell>
+        <mxCell id="F4_470" value="Edukace a zaškolení pacienta" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="1800" y="470" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E4_580" value="Pacient zaškolen" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="1800" y="580" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="F4_690" value="Úprava fitu, softwaru a grip profilů" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="1800" y="690" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E4_800" value="Nový výsledek akceptačního testu" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="1800" y="800" width="360" height="60" as="geometry"/></mxCell>
+
+        <!-- Předání & úhrada -->
+        <mxCell id="F5_140" value="Předání pomůcky a podpis protokolu" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="2220" y="140" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E5_250" value="Protéza předána" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="2220" y="250" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="F5_360" value="Příprava podkladů pro úhradu" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="2220" y="360" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E5_470" value="Podklady odeslány pojišťovně" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="2220" y="470" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="F5_580" value="Komunikace s pojišťovnou" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="2220" y="580" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E5_690" value="Rozhodnutí pojišťovny k dispozici" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="2220" y="690" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="X45_800" value="X4" style="shape=rhombus;fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="2350" y="800" width="60" height="60" as="geometry"/></mxCell>
+        <mxCell id="F5_910" value="Fakturace a platba" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="2220" y="910" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E5_1020" value="Platba přijata" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="2220" y="1020" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="F5_1130" value="Doplňující podklady / odvolání" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="2220" y="1130" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E5_1240" value="Nové rozhodnutí pojišťovny" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="2220" y="1240" width="360" height="60" as="geometry"/></mxCell>
+
+        <!-- Servis & PMS -->
+        <mxCell id="F6_140" value="Založení servisního plánu a PMS sledování" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="2640" y="140" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E6_250" value="Servisní plán aktivní" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="2640" y="250" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="F6_360" value="První servis / kalibrace" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="2640" y="360" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E6_470" value="Servis proveden" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="2640" y="470" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="F6_580" value="Vyhodnocení spokojenosti (NPS) a záznam" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="2640" y="580" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E6_690" value="Spokojenost zaznamenána" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="2640" y="690" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="F6_800" value="Archivace a traceability uzavřena" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;" vertex="1" parent="1"><mxGeometry x="2640" y="800" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="E6_910" value="Případ úspěšně uzavřen" style="shape=hexagon;fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="2640" y="910" width="360" height="60" as="geometry"/></mxCell>
+
+        <!-- Edges -->
+        <mxCell id="edge_E0_140_F0_250" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="E0_140" target="F0_250"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F0_250_E0_360" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F0_250" target="E0_360"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_E0_360_F0_470" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="E0_360" target="F0_470"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F0_470_E0_580" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F0_470" target="E0_580"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_E0_580_F0_690" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="E0_580" target="F0_690"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F0_690_E0_800" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F0_690" target="E0_800"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="edge_E0_800_F1_140" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="E0_800" target="F1_140"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F1_140_E1_250" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F1_140" target="E1_250"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_E1_250_F1_360" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="E1_250" target="F1_360"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F1_360_E1_470" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F1_360" target="E1_470"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_E1_470_F1_580" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="E1_470" target="F1_580"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F1_580_E1_690" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F1_580" target="E1_690"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_E1_690_X12_800" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="E1_690" target="X12_800"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="edge_X12_800_F1_910" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="X12_800" target="F1_910"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F1_910_E1_1020" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F1_910" target="E1_1020"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_E1_1020_F2_140" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="E1_1020" target="F2_140"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="edge_X12_800_F1_1130" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="X12_800" target="F1_1130"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F1_1130_E1_1240" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F1_1130" target="E1_1240"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_E1_1240_F1_580_loop" style="endArrow=block;endFill=1;strokeColor=#666666;curved=1;" edge="1" source="E1_1240" target="F1_580"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="edge_F2_140_E2_250" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F2_140" target="E2_250"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_E2_250_F2_360" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="E2_250" target="F2_360"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F2_360_E2_470" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F2_360" target="E2_470"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_E2_470_F2_580" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="E2_470" target="F2_580"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F2_580_E2_690" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F2_580" target="E2_690"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_E2_690_F2_800" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="E2_690" target="F2_800"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F2_800_E2_910" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F2_800" target="E2_910"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="edge_E2_910_F3_140" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="E2_910" target="F3_140"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F3_140_E3_250" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F3_140" target="E3_250"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_E3_250_X23_360" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="E3_250" target="X23_360"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="edge_X23_360_F3_470" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="X23_360" target="F3_470"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F3_470_E3_580" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F3_470" target="E3_580"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="edge_X23_360_F3_690" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="X23_360" target="F3_690"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F3_690_E3_800" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F3_690" target="E3_800"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_E3_800_F3_140_loop" style="endArrow=block;endFill=1;strokeColor=#666666;curved=1;" edge="1" source="E3_800" target="F3_140"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="edge_E3_580_F4_140" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="E3_580" target="F4_140"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F4_140_E4_250" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F4_140" target="E4_250"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_E4_250_X34_360" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="E4_250" target="X34_360"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="edge_X34_360_F4_470" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="X34_360" target="F4_470"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F4_470_E4_580" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F4_470" target="E4_580"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="edge_X34_360_F4_690" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="X34_360" target="F4_690"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F4_690_E4_800" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F4_690" target="E4_800"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_E4_800_F4_140_loop" style="endArrow=block;endFill=1;strokeColor=#666666;curved=1;" edge="1" source="E4_800" target="F4_140"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="edge_E4_580_F5_140" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="E4_580" target="F5_140"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F5_140_E5_250" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F5_140" target="E5_250"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_E5_250_F5_360" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="E5_250" target="F5_360"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F5_360_E5_470" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F5_360" target="E5_470"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_E5_470_F5_580" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="E5_470" target="F5_580"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F5_580_E5_690" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F5_580" target="E5_690"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="edge_E5_690_F6_140" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="E5_690" target="F6_140"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F6_140_E6_250" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F6_140" target="E6_250"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_E6_250_F6_360" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="E6_250" target="F6_360"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F6_360_E6_470" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F6_360" target="E6_470"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_E6_470_F6_580" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="E6_470" target="F6_580"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F6_580_E6_690" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F6_580" target="E6_690"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_E6_690_F6_800" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="E6_690" target="F6_800"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="edge_F6_800_E6_910" style="endArrow=block;endFill=1;strokeColor=#666666;" edge="1" source="F6_800" target="E6_910"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
